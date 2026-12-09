@@ -7,7 +7,6 @@ workflows:
         - 'actions/cache@v4.3.0'
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-java@v1.4.5'
-        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'holvonix-open/setup-bazelisk@v0.6.1'
     '.github/workflows/release.yml':
         - 'actions/cache@v4.3.0'
@@ -15,6 +14,9 @@ workflows:
         - 'actions/setup-java@v1.4.5'
         - 'holvonix-open/setup-bazelisk@v0.6.1'
         - 'svenstaro/upload-release-action@2.2.1'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v2.8.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/cache@v4.3.0':
         ref: 'v4.3.0'
